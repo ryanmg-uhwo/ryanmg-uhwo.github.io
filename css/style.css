@@ -157,34 +157,34 @@ header {
     padding-top: 6em; */
     font-size: 3.25em;
     padding-top: 6em;
-    color: aqua;
+    color: white;
 }
 
 .epcot h3 {
     font-size: 2em;
-    color: aqua;
+    color: white;
 }
 
 .horseshoe h2 {
     font-size: 3.25em;
-    padding-top: 5em;
-    color: aqua;
+    padding-top: 6em;
+    color: white;
 }
 
 .horseshoe h3 {
     font-size: 2em;
-    color: aqua;
+    color: white;
 }
 
 .hth h2 {
     font-size: 3.25em;
-    padding-top: 5em;
-    color: aqua;
+    padding-top: 6em;
+    color: white;
 }
 
 .hth h3 {
     font-size: 2em;
-    color: aqua;
+    color: white;
 }
 
 .hero-projectdetails {
@@ -252,7 +252,7 @@ header {
 }
 
 .projects h3 {
-    color: aqua;
+    color: white;
     font-size: 2em;
 }
 
@@ -312,12 +312,12 @@ header {
 
 .about h3 {
     font-size: 2em;
-    color: aqua;
+    color: white;
 }
 
 .about p {
     font-size: 1.3125rem;
-    color: magenta;
+    color: white;
 }
 
 .centered {
@@ -676,10 +676,10 @@ svg {
 }
 
 .work-process img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block; 
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
 
 h3.meText {
@@ -695,6 +695,7 @@ h3.meText {
         width: 35ch;
     }
 }
+
 span.headTitle {
     font-size: .5em;
     font-weight: 300;
@@ -712,15 +713,15 @@ span.headTitle {
     margin: 0;
     padding: 1.5em;
     list-style: none;
-    display: flex; 
+    display: flex;
     line-height: 1.4;
     background-size: cover;
     background-color: var(--black);
     /* justify-content: space-between; */
     align-items: center;
 }
+
 .site-footer a {
     color: white;
     text-decoration: none;
 }
-
