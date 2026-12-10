@@ -39,7 +39,6 @@ body {
     color: white;
     font-size: 1.25rem;
     font-weight: 800;
-    /* padding-left: 1em; */
 }
 
 .navbar-brand:hover {
@@ -61,28 +60,6 @@ button.navbar-toggler {
 span.navbar-toggler-icon {
     color: white;
 }
-
-/* .site-header {
-    position: absolute;
-    width: 100%;
-    padding: 1em;
-    display: flex;
-    justify-content: space-between;
-    align-items: center; 
-}
-
-.site-header a {
-    color: var(--bs-primary);
-    text-decoration: none; }
-.site-header h1 {
-    font-size: 1.5em;
-    margin: 0; }
-.site-header .site-id {
-    display: flex;
-    align-items: center; }
-.site-header .logo {
-    width: 150px;
-    margin-right: .5em; } */
 
 header {
     top: 0;
@@ -142,19 +119,7 @@ header {
     padding-top: 3em;
 }
 
-/* .hero h3 {
-    width: 19em;
-}
-
-@media (min-width: 768px) {
-    .hero h3 {
-        width: 35em;
-    }
-} */
-
 .epcot h2 {
-    /* font-size: 2em;
-    padding-top: 6em; */
     font-size: 3.25em;
     padding-top: 6em;
     color: white;
@@ -188,18 +153,8 @@ header {
 }
 
 .hero-projectdetails {
-    /* background-size: cover; */
-    /* min-height: 21.75rem;
-    max-height: 28.25rem; */
-    /* width: 100%; */
-    /* height: auto; */
-    /* position: relative; */
     color: white;
 }
-
-/* .epcot img {
-    background-repeat: no-repeat;
-    background-image: url('../images/Portfolio_EPCOT1.png');} */
 
 .epcot {
     background-size: cover;
@@ -214,7 +169,7 @@ header {
 
 .horseshoe {
     background-size: cover;
-    background-image: url('../images/horseshoe-gradient-test.png');
+    background-image: url('../images/horseshoe-gradient.png');
     background-repeat: no-repeat;
     min-height: 31rem;
     max-height: 50rem;
